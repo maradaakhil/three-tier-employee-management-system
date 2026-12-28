@@ -48,7 +48,7 @@ employee-management-system/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/three-tier-employee-management-system.git
+git clone https://github.com/maradaakhil/three-tier-employee-management-system.git
 cd three-tier-employee-management-system
 ```
 
