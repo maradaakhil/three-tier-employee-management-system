@@ -19,22 +19,6 @@ A Python-based Employee Management System built using **three-tier architecture*
 - Ubuntu Linux
 - Git and GitHub
 
-## Project Structure
-
-```text
-employee-management-system/
-├── docker_manager.py
-├── backend/
-│   ├── Dockerfile
-│   ├── app.py
-│   └── requirements.txt
-├── frontend/
-│   ├── Dockerfile
-│   ├── app.py
-│   └── requirements.txt
-└── README.md
-```
-
 ## Features
 
 - Employee information management.
@@ -42,7 +26,6 @@ employee-management-system/
 - MySQL database connectivity.
 - Docker containerization.
 - Docker networking and persistent storage.
-
 
 ## Future Enhancements
 
