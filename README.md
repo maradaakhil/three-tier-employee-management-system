@@ -43,26 +43,6 @@ employee-management-system/
 - Docker containerization.
 - Docker networking and persistent storage.
 
-## Run the Project
-
-Clone the repository:
-
-```bash
-git clone https://github.com/maradaakhil/three-tier-employee-management-system.git
-cd three-tier-employee-management-system
-```
-
-Start the application:
-
-```bash
-python3 docker_manager.py
-```
-
-Open in your browser:
-
-```text
-http://localhost:8501
-```
 
 ## Future Enhancements
 
