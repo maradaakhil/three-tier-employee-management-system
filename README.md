@@ -64,14 +64,6 @@ Open in your browser:
 http://localhost:8501
 ```
 
-## Learning Outcomes
-
-- Three-tier architecture.
-- Docker images and containers.
-- Docker networking and volumes.
-- Python and MySQL integration.
-- Linux and Git commands.
-
 ## Future Enhancements
 
 - Admin and employee authentication.
